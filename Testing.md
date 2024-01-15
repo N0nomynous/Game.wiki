@@ -25,8 +25,16 @@ After getting shot, the player takes damage worth 2 health points which are bein
 ![After start, Score 0](https://github.com/N0nomynous/Game/assets/145754875/3ef3d72b-cf38-4f61-8f05-77aa707e2799)
 At the beginning of the game, the score starts at 0.
 
-![After destorying Battleship, Score 15](https://github.com/N0nomynous/Game/assets/145754875/7a0c0a5a-8552-41b6-b59d-f77d0c5db023)
+![After destroying Battleship, Score 15](https://github.com/N0nomynous/Game/assets/145754875/7a0c0a5a-8552-41b6-b59d-f77d0c5db023)
 Per battleship destroyed, the score will go up by 15 points.
+
+## Safety Shield
+![Bubble helping player absorbing damage after shooting down a few enemies](https://github.com/N0nomynous/Game/assets/145754875/32957c99-0ec2-43dc-87ca-cf1bd40e600d)
+A Special feature we have added to this game to help the player, is the safety shield. The safety shield is supposed to be a cool, very useful feature which gives the player a few seconds of invincibility.
+
+## Big Bubble creating AOE attack
+![Big Bubble creates many lines which do damage to enemy battleships](https://github.com/N0nomynous/Game/assets/145754875/041fa850-5c71-41db-95ca-0a3cb2136470)
+This extra large bubble is another special feature that has been added to the game in order to help the player once more by creating an AOE attack when flying into the bubble. AOE is the short term for area of effect which is a term used in games for attacks that cover a wider area and does damage to multiple enemies at once.
 
 ## Enemies test
 ![Enemy battleship starts randomly](https://github.com/N0nomynous/Game/assets/145754875/7e5aa5ec-e202-4b3c-9400-c6480839b5c2)
