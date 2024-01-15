@@ -28,6 +28,8 @@ At the beginning of the game, the score starts at 0.
 ![After destroying Battleship, Score 15](https://github.com/N0nomynous/Game/assets/145754875/7a0c0a5a-8552-41b6-b59d-f77d0c5db023)
 Per battleship destroyed, the score will go up by 15 points.
 
+Another interesting feature we have added is that the players' score will go down by each battleship that passes without destroying it. However, the player will not get punished if he lets too many battleships pass, this feature has simply been added to give the player a feeling of the main objective of the game being to achieve the highest score. This could be a good point to compete with other people when playing the game.
+
 ## Safety Shield
 ![Bubble helping player absorbing damage after shooting down a few enemies](https://github.com/N0nomynous/Game/assets/145754875/32957c99-0ec2-43dc-87ca-cf1bd40e600d)
 A Special feature that has been added to this game to help the player, is the safety shield. The safety shield is supposed to be a cool, very useful feature which gives the player a few seconds of invincibility. Additionally, the safety shield changes colours to make it look more attractive and not so boring as a overall game.
