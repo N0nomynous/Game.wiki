@@ -3,10 +3,9 @@
 ## This project has been created by:
 
 ### Asim Nawaiz
-Responsible for most of the production of the game, code, behaviours etc.
 
 ### Ismaeel Omar
-Responsible for the presentation and gave ideas for the game aesthetics.
 
 ### Noman Syed
-responsible for the wiki and documentation of the game as well as selection of the Game images.
+
+We have all worked together in every aspect of the game and discussed the different parts with each other. All team members have are responsible for the production of the game (code, behaviours etc.), for the presentation, ideas, game aesthetics, wiki and documentation.
