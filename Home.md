@@ -1,6 +1,6 @@
-Welcome to the Game wiki of Space Warriors!
+# Welcome to the Game wiki of Space Warriors!
 
-This project has been created by:
+### This project has been created by:
 
 ## **Asim Nawaiz**
 Responsible for most of the production of the game, code, behaviours etc.
