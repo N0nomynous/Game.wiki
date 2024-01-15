@@ -6,10 +6,10 @@ The **Main Menu** is basically the point from where the game can be started from
 
 ## Timer test
 ![After start, Timer 1](https://github.com/N0nomynous/Game/assets/145754875/cdfcb405-b775-4a56-ad7e-88ad2dbc7be5)
-The timer after start of the game is does not count in seconds but in twice the speed. So instead of 1 second into the game, the game will have counted 2 seconds. This is our time counter in this game. 
+The timer after starting the game does not count in seconds but in twice the speed. So instead of 1 second into the game, the game will have counted 2 seconds. This is the how the time counter system works in this game. 
 
 ![After start, Timer 2](https://github.com/N0nomynous/Game/assets/145754875/a6c4494f-eaf9-4908-9814-b5caeee49109)
-This image was taken a short while after the first, to show that the timer system we are using is working perfectly fine.
+This image was taken a short while after the first, to show that the timer system being used is working perfectly fine.
 
 ## Health test
 ![Health at the beginning of game is at 20](https://github.com/N0nomynous/Game/assets/145754875/5c82bef8-cd54-48eb-82f4-91bfe83c9193)
@@ -30,19 +30,19 @@ Per battleship destroyed, the score will go up by 15 points.
 
 ## Safety Shield
 ![Bubble helping player absorbing damage after shooting down a few enemies](https://github.com/N0nomynous/Game/assets/145754875/32957c99-0ec2-43dc-87ca-cf1bd40e600d)
-A Special feature we have added to this game to help the player, is the safety shield. The safety shield is supposed to be a cool, very useful feature which gives the player a few seconds of invincibility.
+A Special feature that has been added to this game to help the player, is the safety shield. The safety shield is supposed to be a cool, very useful feature which gives the player a few seconds of invincibility. Additionally, the safety shield changes colours to make it look more attractive and not so boring as a overall game.
 
 ## Big Bubble creating AOE attack
 ![Big Bubble creates many lines which do damage to enemy battleships](https://github.com/N0nomynous/Game/assets/145754875/041fa850-5c71-41db-95ca-0a3cb2136470)
-This extra large bubble is another special feature that has been added to the game in order to help the player once more by creating an AOE attack when flying into the bubble. AOE is the short term for area of effect which is a term used in games for attacks that cover a wider area and does damage to multiple enemies at once.
+This extra large bubble is another special feature that has been added to the game in order to help the player once more by creating an AOE attack when flying into the bubble. AOE is the short term for "**area of effect**" which is a term used in games for attacks that cover a wider area and does damage to multiple enemies at once.
 
 ## Enemies test
 ![Enemy battleship starts randomly](https://github.com/N0nomynous/Game/assets/145754875/7e5aa5ec-e202-4b3c-9400-c6480839b5c2)
 The big enemy battleship always spawns randomly making it unpredictable.
 
 ![Enemy battleship starts randomly 2](https://github.com/N0nomynous/Game/assets/145754875/d9033105-eb2a-482d-bcab-23d208182b7f)
-This image was just taken to prove the functionality of the enemies as well as prove the fact that the battleship spawns randomly.
+This image was just taken to prove the functionality of the enemies as well as to prove the fact that the battleship spawns randomly.
 
 ## Game Over test
 ![Game Over works](https://github.com/N0nomynous/Game/assets/145754875/8d28ebf7-7cab-410a-823a-4f0364307e6f)
-The game over screen appears once the health drops to 0.
+The game over screen appears once the health drops to 0 as well as a explosion image.
