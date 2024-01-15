@@ -47,4 +47,4 @@ This image was just taken to prove the functionality of the enemies as well as t
 
 ## Game Over test
 ![Game Over works](https://github.com/N0nomynous/Game/assets/145754875/8d28ebf7-7cab-410a-823a-4f0364307e6f)
-The game over screen appears once the health drops to 0 as well as an explosion image.
+The game over screen appears once the health drops to 0 as well as an explosion image symbolising the destruction of the hero ship.
