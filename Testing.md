@@ -2,7 +2,7 @@
 
 ## Main Menu test
 ![Main Menu](https://github.com/N0nomynous/Game/assets/145754875/a5043bfd-4e1a-4fab-ab35-fd314f646660)
-The **Main Menu** is basically the point from where the game can be started from.
+The **Main Menu** is basically the point from where the game can be started from. The main menu is the point from where the game also starts.
 
 ## Timer test
 ![After start, Timer 1](https://github.com/N0nomynous/Game/assets/145754875/cdfcb405-b775-4a56-ad7e-88ad2dbc7be5)
